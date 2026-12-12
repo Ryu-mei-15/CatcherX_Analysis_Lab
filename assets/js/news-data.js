@@ -2,6 +2,16 @@
 
 window.catcherXNews = Object.freeze([
     {
+        date: '2026-12-11',
+        displayDate: '2026.12.11',
+        category: '受賞',
+        categoryType: 'award',
+        title: 'WISS 2026で対話発表賞（一般）を受賞しました',
+        summary: '「CatcherX: 捕球に続く送球による進塁阻止を扱うVR捕手システム」が，参加者投票で決定する対話発表賞（一般）を受賞しました．',
+        href: 'events/wiss-2026/',
+        linkLabel: '受賞した研究を見る'
+    },
+    {
         date: '2026-10-19',
         displayDate: '2026.10.19',
         category: '採択',

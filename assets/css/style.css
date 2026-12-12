@@ -5154,6 +5154,7 @@ tbody tr:hover {
 
 .archive-legend i.published { background: #16845b; }
 .archive-legend i.accepted { background: #2563a6; }
+.archive-legend i.awarded { background: #704098; }
 .archive-legend i.submitted { background: #c77b13; }
 .archive-legend i.preparing { background: #b97912; }
 .archive-legend i.archived { background: #3978a8; }
@@ -5200,6 +5201,7 @@ tbody tr:hover {
 
 .archive-event-card.published { border-top-color: #16845b; }
 .archive-event-card.accepted { border-top-color: #2563a6; }
+.archive-event-card.awarded { border-top-color: #704098; }
 .archive-event-card.submitted { border-top-color: #c77b13; }
 .archive-event-card.preparing { border-top-color: #b97912; background: #fffdf8; }
 .archive-event-card.archived { border-top-color: #3978a8; }
@@ -5232,6 +5234,7 @@ tbody tr:hover {
 
 .archive-status.published { background: #e8f5ef; color: #116743; }
 .archive-status.accepted { background: #e7f1fb; color: #175d91; }
+.archive-status.awarded { background: #f5ebff; color: #704098; }
 .archive-status.submitted { background: #fff2dc; color: #8b570b; }
 .archive-status.preparing { background: #fff2dc; color: #815006; }
 .archive-status.archived { background: #e9f2f9; color: #245d88; }
