@@ -24,6 +24,94 @@
     --radius: 12px;
 }
 
+/* ===== Language switch ===== */
+.language-switch {
+    display: inline-flex;
+    flex: 0 0 auto;
+    gap: 0.2rem;
+    padding: 0.25rem;
+    border: 1px solid rgba(118, 153, 181, 0.55);
+    border-radius: 999px;
+    background: rgba(255, 255, 255, 0.78);
+}
+
+.language-switch a {
+    display: grid;
+    min-width: 2.45rem;
+    min-height: 2rem;
+    padding: 0.25rem 0.55rem;
+    place-items: center;
+    border-radius: 999px;
+    color: var(--primary-dark);
+    font-family: Inter, "Noto Sans JP", sans-serif;
+    font-size: 0.78rem;
+    font-weight: 700;
+    letter-spacing: 0.06em;
+    text-decoration: none;
+}
+
+.language-switch a:hover,
+.language-switch a:focus-visible {
+    background: var(--primary-fade);
+}
+
+.language-switch a.is-current {
+    background: var(--primary-color);
+    color: #fff;
+}
+
+.english-archive .archive-hero-copy h1 {
+    max-width: 15ch;
+    font-size: clamp(3.1rem, 6.8vw, 6.6rem);
+    line-height: 0.98;
+}
+
+.english-event-grid {
+    align-items: stretch;
+}
+
+.english-news-list {
+    display: grid;
+    gap: 1rem;
+}
+
+.english-news-list article {
+    display: grid;
+    grid-template-columns: minmax(8rem, 0.22fr) minmax(0, 1fr);
+    gap: 1.25rem;
+    padding: 1.25rem 0;
+    border-bottom: 1px solid var(--border-color);
+}
+
+.english-news-list h3,
+.english-news-list p {
+    margin: 0;
+}
+
+.english-news-list p {
+    margin-top: 0.4rem;
+    color: var(--text-muted);
+    line-height: 1.75;
+}
+
+@media (max-width: 560px) {
+    .language-switch {
+        position: absolute;
+        top: 0.9rem;
+        right: 1rem;
+    }
+
+    .english-archive .archive-hero-copy h1 {
+        max-width: none;
+        font-size: clamp(2.7rem, 13vw, 4.2rem);
+    }
+
+    .english-news-list article {
+        grid-template-columns: 1fr;
+        gap: 0.65rem;
+    }
+}
+
 /* ===== 追加分析・再現性 ===== */
 .research-container {
     display: grid;
