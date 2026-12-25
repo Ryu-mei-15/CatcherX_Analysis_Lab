@@ -3806,6 +3806,25 @@ tbody tr:hover {
     background: #525b64;
 }
 
+.wiss-material {
+    margin-top: 2rem;
+    scroll-margin-top: 5rem;
+}
+
+.wiss-material h2 {
+    color: var(--primary-dark);
+}
+
+.event-overview ol {
+    margin: 0;
+    padding-inline-start: 1.5rem;
+    line-height: 1.85;
+}
+
+.event-overview li + li {
+    margin-top: 0.5rem;
+}
+
 .paper-fallback {
     position: absolute;
     inset: 50% auto auto 50%;
@@ -7950,44 +7969,28 @@ tbody tr:hover {
 .experience-throw-flow strong { display: block; margin-top: 2rem; color: #fff; font-size: 0.96rem; }
 .experience-throw-flow p { margin: 0.5rem 0 0; color: #c8dce8; font-size: 0.75rem; line-height: 1.7; }
 
-.experience-scenarios {
-    display: flex;
-    flex-wrap: wrap;
-    gap: 0.5rem;
-    margin-top: 1.2rem;
-}
-
-.experience-scenarios span {
-    padding: 0.42rem 0.7rem;
-    border: 1px solid rgba(255, 255, 255, 0.18);
-    border-radius: 999px;
-    color: #d9edf8;
-    font-size: 0.68rem;
-    font-weight: 700;
-}
-
-.experience-wiss-figure {
-    display: grid;
-    grid-template-columns: minmax(0, 1.15fr) minmax(280px, 0.85fr);
+.experience-defense-note {
     margin-top: 2rem;
+    padding: clamp(1rem, 3vw, 2rem);
+    border-radius: 12px;
     background: #fff;
 }
 
-.experience-wiss-figure figcaption {
-    grid-template-columns: 1fr;
-    align-content: center;
-    order: 2;
-    padding: 2rem;
+.experience-defense-note h3 { margin: 0; color: var(--primary-dark); }
+.experience-defense-note dl {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, 17rem), 1fr));
+    gap: 1rem;
+    margin: 1rem 0;
 }
-
-.experience-wiss-crop {
-    min-height: 340px;
-    background-color: #d9e8f2;
-    background-image: url('../images/experience/wiss2026-scene-source.png');
-    background-repeat: no-repeat;
-    background-size: 260% auto;
-    background-position: 87% 41%;
+.experience-defense-note dl div {
+    padding: 1rem;
+    border-left: 3px solid var(--primary-light);
+    background: #f1f7fb;
 }
+.experience-defense-note dt { font-weight: 700; color: var(--primary-dark); }
+.experience-defense-note dd { margin: 0.35rem 0 0; }
+.experience-defense-note a { color: var(--primary-color); font-weight: 700; }
 
 .experience-purpose-grid {
     display: grid;
@@ -8064,9 +8067,7 @@ tbody tr:hover {
     .experience-version-grid article { min-height: 0; }
     .experience-limit-note { grid-template-columns: 1fr; gap: 0.6rem; }
     .experience-visual-explanation,
-    .experience-wiss-figure { grid-template-columns: 1fr; }
     .experience-figure figcaption { grid-template-columns: 1fr; gap: 0.55rem; }
-    .experience-wiss-crop { min-height: 300px; background-size: 285% auto; }
 }
 
 @media (max-width: 480px) {
@@ -8076,7 +8077,6 @@ tbody tr:hover {
     .system-experience-flow,
     .experience-throw-flow { grid-template-columns: 1fr; }
     .experience-hero h1 { font-size: 2.35rem; }
-    .experience-wiss-crop { min-height: 230px; }
 }
 
 /* ===== 9回裏の夢：社会実装構想 ===== */

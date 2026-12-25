@@ -18,7 +18,8 @@ window.catcherXEvents = Object.freeze([
             { href: '#interaction', label: '進塁阻止の体験', detail: '走者の開始からアウト／セーフまで', group: '研究概要' },
             { href: '#assist', label: '送球アシスト', detail: '方向意図と三次元誤差を残す設計', group: '実装概要' },
             { href: '#future', label: '未来ビジョン', detail: '捕手視点のプレイ・ラボへの発展', group: '今後の展望' },
-            { href: 'paper.html', label: '投稿予稿', detail: 'WISS 2026投稿版・3ページ', group: '発表資料' }
+            { href: 'paper.html#proceedings', label: '予稿集掲載版', detail: '発表番号 3-A22・3ページ', group: '発表資料' },
+            { href: 'paper.html#poster', label: '発表ポスター', detail: '当日の発表資料・2ページ', group: '発表資料' }
         ]
     },
     {
@@ -49,12 +50,16 @@ window.catcherXEvents = Object.freeze([
         year: '2027',
         shortTitle: 'インタラクション2027',
         title: 'インタラクション2027',
-        type: 'planned',
-        status: '発表目標',
-        stage: '今後の研究',
-        description: 'CatcherXの次段階の成果発表を目指す記録枠です．研究計画，取得データ，投稿資料を進展に合わせて追加します．',
-        note: '現時点では発表目標を記録しており，投稿・採択・発表は未確定です．',
-        links: []
+        subtitle: 'CatcherX: 捕って，投げて，指示して，チームの守備に関わるVR捕手システム',
+        type: 'submitted',
+        status: '投稿済み',
+        stage: '投稿研究',
+        description: '打球後，球を持っていない捕手が野手に送球先や中継の要否を指示し，本塁へ返球されたら自ら捕って走者にタッチする．チームの守備に関わる体験へと広げました．',
+        note: 'インタラクション2027に投稿しました．採否・発表日程は未確定です．このページでは研究概要のみを公開しています．',
+        links: [
+            { href: '../wiss-2026/', label: '前段階：WISS 2026', detail: '捕球後の持ち替え・送球と盗塁阻止', group: '関連する研究' },
+            { href: '../ec2026/', label: '前段階：EC2026', detail: '配球から捕球・次球判断まで', group: '関連する研究' }
+        ]
     },
     {
         id: 'ec-special-issue',
@@ -78,11 +83,15 @@ window.catcherXEvents = Object.freeze([
         year: '2025',
         shortTitle: 'EC2025',
         title: 'EC2025',
-        type: 'archived',
-        status: '発表済み・整理中',
+        subtitle: 'CatcherX: すべての球種を再現するVR捕球シミュレータ',
+        type: 'published',
+        status: '発表済み・予稿公開',
         stage: '研究成果',
-        description: 'EC2025におけるCatcherXの研究記録を収める枠です．',
-        note: '当時の資料とデータを確認後，公開可能な内容から順次追加します．',
-        links: []
+        description: '球速や回転など10項目の投球条件を設定し，捕手の視点で迫ってくる球を，自分でミットを動かして受けるVRシミュレータを開発しました．',
+        note: '山口 瑞悠・橋田 光代（福知山公立大学）．EC2025論文集，pp. 176–182．一般セッション優秀賞を受賞しました．',
+        links: [
+            { href: '#proceedings', label: '予稿を読む', detail: 'EC2025論文集・全7ページをサイト内で閲覧', group: '発表資料' },
+            { href: '../ec2026/', label: '次の研究：EC2026', detail: '捕球から，配球とその結果を次球へ生かす体験へ', group: '関連する研究' }
+        ]
     }
 ]);

@@ -9,15 +9,20 @@
 \citation{gino2024}
 \citation{kokubuHMD2025}
 \citation{ec2026}
+\citation{mlbBarrel}
+\citation{mlbFourthOut}
 \@writefile{toc}{\contentsline {section}{\numberline {1}はじめに}{1}{}\protected@file@percent }
 \@writefile{toc}{\contentsline {section}{\numberline {2}関連研究}{1}{}\protected@file@percent }
 \@writefile{toc}{\contentsline {section}{\numberline {3}配球から打球発生まで}{1}{}\protected@file@percent }
 \@writefile{toc}{\contentsline {subsection}{\numberline {3.1}投球から次球までの流れ}{1}{}\protected@file@percent }
 \@writefile{toc}{\contentsline {subsection}{\numberline {3.2}打者のスイング・見逃し選択}{1}{}\protected@file@percent }
+\@writefile{lof}{\contentsline {figure}{\numberline {1}{\ignorespaces 左前打における打球・走塁・返球経路の例（走者二塁）}}{1}{}\protected@file@percent }
+\newlabel{fig:defense-route}{{1}{1}{}{figure.1}{}}
 \@writefile{toc}{\contentsline {subsection}{\numberline {3.3}バットと球の接触判定}{1}{}\protected@file@percent }
 \@writefile{toc}{\contentsline {section}{\numberline {4}打球後の守備・走塁と捕手操作}{1}{}\protected@file@percent }
 \@writefile{toc}{\contentsline {subsection}{\numberline {4.1}打球処理と野手・走者}{1}{}\protected@file@percent }
 \@writefile{toc}{\contentsline {subsection}{\numberline {4.2}捕手による守備指示}{1}{}\protected@file@percent }
+\@writefile{toc}{\contentsline {subsection}{\numberline {4.3}本塁での捕球・アウト判定}{1}{}\protected@file@percent }
 \bibcite{ec2025}{1}
 \bibcite{ec2026}{2}
 \bibcite{wiss2026}{3}
@@ -27,17 +32,21 @@
 \bibcite{yanase2021}{7}
 \bibcite{gino2024}{8}
 \bibcite{kokubuHMD2025}{9}
-\@writefile{lof}{\contentsline {figure}{\numberline {1}{\ignorespaces 左前打における打球・走塁・返球経路の例（走者二塁）}}{2}{}\protected@file@percent }
-\newlabel{fig:defense-route}{{1}{2}{}{figure.1}{}}
-\@writefile{lof}{\contentsline {figure}{\numberline {2}{\ignorespaces 守備指示の適用時刻を示す模式図（イベント順のみ）}}{2}{}\protected@file@percent }
+\bibcite{mlbBarrel}{10}
+\bibcite{mlbFourthOut}{11}
+\@writefile{lof}{\contentsline {figure}{\numberline {2}{\ignorespaces 左前打（走者二塁）の守備連携．星印は外野送球中に本塁指示を確定した例を示す．矢印は事象の順序を示し，間隔は実時間に対応しない．}}{2}{}\protected@file@percent }
 \newlabel{fig:defense-coordination}{{2}{2}{}{figure.2}{}}
 \@writefile{lot}{\contentsline {table}{\numberline {1}{\ignorespaces 実装した指示適用規則から導かれる変更可能な送球}}{2}{}\protected@file@percent }
 \newlabel{tab:command-applicability}{{1}{2}{}{table.1}{}}
-\@writefile{toc}{\contentsline {subsection}{\numberline {4.3}本塁での受球・アウト判定}{2}{}\protected@file@percent }
-\@writefile{toc}{\contentsline {subsection}{\numberline {4.4}試合状態の継続}{2}{}\protected@file@percent }
-\@writefile{lot}{\contentsline {table}{\numberline {2}{\ignorespaces 主要機能の回帰検証}}{2}{}\protected@file@percent }
+\@writefile{lot}{\contentsline {table}{\numberline {2}{\ignorespaces 検証条件と期待した動作，各条件の結果}}{2}{}\protected@file@percent }
 \newlabel{tab:regression}{{2}{2}{}{table.2}{}}
-\@writefile{toc}{\contentsline {section}{\numberline {5}実装状況と回帰検証}{2}{}\protected@file@percent }
+\@writefile{toc}{\contentsline {subsection}{\numberline {4.4}試合状態の継続}{2}{}\protected@file@percent }
+\@writefile{toc}{\contentsline {section}{\numberline {5}守備指示と本塁判定の動作検証}{2}{}\protected@file@percent }
+\@writefile{toc}{\contentsline {paragraph}{中継の通し検証}{2}{}\protected@file@percent }
+\@writefile{toc}{\contentsline {paragraph}{本塁判定}{2}{}\protected@file@percent }
+\@writefile{toc}{\contentsline {paragraph}{更新間隔と判定}{2}{}\protected@file@percent }
+\@writefile{lof}{\contentsline {figure}{\numberline {3}{\ignorespaces 打球後の捕手視点画面．野手・走者と試合状況を表示する．中央のSAFEは打者走者に対する判定である．}}{2}{}\protected@file@percent }
+\newlabel{fig:catcher-view}{{3}{2}{}{figure.3}{}}
 \@writefile{toc}{\contentsline {section}{\numberline {6}考察と今後の課題}{2}{}\protected@file@percent }
 \@writefile{toc}{\contentsline {section}{\numberline {7}まとめ}{2}{}\protected@file@percent }
 \gdef \@abspage@last{2}

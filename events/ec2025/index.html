@@ -3,8 +3,8 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="CatcherXの発表ごとの研究記録，データ，論文，発表資料を確認するページ">
-    <title>発表記録 | CatcherX Research Archive</title>
+    <meta name="description" content="EC2025で発表したCatcherXの原型．多様な球種を設定し，捕手視点で投球を受けるVR捕球シミュレータの研究概要と予稿．">
+    <title>EC2025 | CatcherX Research Archive</title>
     <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text x=%2250%%22 y=%2250%%22 style=%22dominant-baseline:central;text-anchor:middle;font-size:90px;%22>⚾</text></svg>">
     <link rel="stylesheet" href="../../assets/css/style.css">
 </head>
@@ -29,6 +29,9 @@
                 <h1 id="eventTitle">発表記録を読み込んでいます</h1>
                 <p id="eventSubtitle"></p>
                 <span id="eventStatus" class="archive-status">確認中</span>
+                <div class="wiss-hero-actions">
+                    <a class="archive-button primary" href="#proceedings">予稿を読む</a>
+                </div>
             </div>
         </header>
         <div class="container event-page-body">
@@ -36,7 +39,25 @@
                 <div><p class="section-kicker">ABOUT THIS PRESENTATION</p><h2 id="event-overview-title">この発表について</h2></div>
                 <div><p id="eventDescription"></p><p id="eventNote" class="event-note"></p></div>
             </section>
-            <div id="eventContents" class="event-contents" aria-live="polite"></div>
+            <div class="event-contents">
+                <section class="event-overview">
+                    <div><p class="section-kicker">PITCH SETTINGS</p><h2>受けたい投球を自分で作る</h2></div>
+                    <div><p>球速，変化量，コース，回転量など計10項目を調整できます．球の軌道をあらかじめ固定するのではなく，重力・空気抵抗・回転による力をUnityで逐次計算します．同じコースを狙う投球でも，速度や回転を変えて，捕手からどう見えるかを体験できます．</p></div>
+                </section>
+                <section class="event-overview">
+                    <div><p class="section-kicker">CATCHING EXPERIENCE</p><h2>正面から迫る球を受ける</h2></div>
+                    <div><p>左手のコントローラをミットに見立て，投球に合わせて自分で動かします．球が近づく視覚演出や風切り音で緊張感を伝え，捕球結果は音や振動などで知らせます．実際の球が身体に当たることなく，捕れなかった投球にも繰り返し挑戦できます．</p><p class="event-note">この発表の中心は捕球体験の設計と実装です．捕球技能の向上を比較実験で確認したものではありません．</p></div>
+                </section>
+            </div>
+            <div id="eventContents" class="event-contents"></div>
+            <section id="proceedings" class="wiss-material" aria-labelledby="proceedings-title">
+                <h2 id="proceedings-title">EC2025予稿</h2>
+                <p>山口 瑞悠・橋田 光代「CatcherX: すべての球種を再現するVR捕球シミュレータ」．EC2025論文集，pp. 176–182（全7ページ）．</p>
+                <div class="paper-viewer-shell">
+                    <iframe class="paper-frame" src="materials/IPSJ-EC2025025.pdf#view=FitH" title="EC2025 CatcherX予稿（全7ページ）" loading="lazy"></iframe>
+                </div>
+                <p><a href="materials/IPSJ-EC2025025.pdf" target="_blank" rel="noopener">PDFを別タブで開く</a> ／ <a href="https://ipsj.ixsq.nii.ac.jp/records/2003671">情報処理学会電子図書館の掲載ページ</a></p>
+            </section>
         </div>
     </main>
     <footer class="site-footer">

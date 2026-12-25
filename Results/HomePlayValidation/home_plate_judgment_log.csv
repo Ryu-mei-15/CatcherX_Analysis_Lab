@@ -1,0 +1,17 @@
+run_id,refresh_hz,scenario_type,finished,result_event_count,catcher_control_time,tag_time,runner_home_time,held_at_contact,dropped_event_count,result,passed_assertions,total_assertions
+home_30hz_caught_and_tagged,30,caught_and_tagged,true,1,2.837500,4.455864,4.535250,true,0,OUT,8,8
+home_30hz_dropped_after_catch,30,dropped_after_catch,true,1,2.837500,,4.535250,false,1,SAFE,8,8
+home_30hz_held_without_tag,30,held_without_tag,true,1,2.837500,,4.535250,true,0,SAFE,8,8
+home_30hz_not_caught,30,not_caught,true,1,,,4.535250,false,0,SAFE,8,8
+home_72hz_caught_and_tagged,72,caught_and_tagged,true,1,2.836806,4.448092,4.535250,true,0,OUT,8,8
+home_72hz_dropped_after_catch,72,dropped_after_catch,true,1,2.836806,,4.535250,false,1,SAFE,8,8
+home_72hz_held_without_tag,72,held_without_tag,true,1,2.836806,,4.535250,true,0,SAFE,8,8
+home_72hz_not_caught,72,not_caught,true,1,,,4.535250,false,0,SAFE,8,8
+home_90hz_caught_and_tagged,90,caught_and_tagged,true,1,2.837037,4.446982,4.535250,true,0,OUT,8,8
+home_90hz_dropped_after_catch,90,dropped_after_catch,true,1,2.837037,,4.535250,false,1,SAFE,8,8
+home_90hz_held_without_tag,90,held_without_tag,true,1,2.837037,,4.535250,true,0,SAFE,8,8
+home_90hz_not_caught,90,not_caught,true,1,,,4.535250,false,0,SAFE,8,8
+home_144hz_caught_and_tagged,144,caught_and_tagged,true,1,2.836806,4.445317,4.535250,true,0,OUT,8,8
+home_144hz_dropped_after_catch,144,dropped_after_catch,true,1,2.836806,,4.535250,false,1,SAFE,8,8
+home_144hz_held_without_tag,144,held_without_tag,true,1,2.836806,,4.535250,true,0,SAFE,8,8
+home_144hz_not_caught,144,not_caught,true,1,,,4.535250,false,0,SAFE,8,8

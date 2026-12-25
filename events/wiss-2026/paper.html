@@ -3,8 +3,8 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="WISS 2026投稿予稿『CatcherX: 捕球に続く送球による進塁阻止を扱うVR捕手システム』の閲覧ページ">
-    <title>WISS 2026投稿予稿 | CatcherX</title>
+    <meta name="description" content="WISS 2026デモ発表3-A22の予稿集掲載版と発表ポスターを閲覧するページ">
+    <title>WISS 2026 予稿・発表ポスター | CatcherX</title>
     <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text x=%2250%%22 y=%2250%%22 style=%22dominant-baseline:central;text-anchor:middle;font-size:90px;%22>📄</text></svg>">
     <link rel="stylesheet" href="../../assets/css/style.css">
 </head>
@@ -26,52 +26,44 @@
         <a class="wiss-paper-back" href="index.html">← WISS 2026の研究概要へ戻る</a>
         <header class="paper-heading">
             <div>
-                <p class="section-kicker">WISS 2026 · SUBMITTED MANUSCRIPT</p>
+                <p class="section-kicker">WISS 2026 · PRESENTATION MATERIALS</p>
                 <h1>CatcherX: 捕球に続く送球による進塁阻止を扱うVR捕手システム</h1>
                 <p class="paper-authors">山口 瑞悠・橋田 光代<span>福知山公立大学</span></p>
             </div>
             <dl class="paper-metadata">
-                <div><dt>文書種別</dt><dd>投稿予稿</dd></div>
-                <div><dt>ページ数</dt><dd>3ページ</dd></div>
-                <div><dt>状態</dt><dd><span class="status-dot"></span>投稿版</dd></div>
+                <div><dt>発表番号</dt><dd>3-A22</dd></div>
+                <div><dt>発表形式</dt><dd>デモ発表</dd></div>
+                <div><dt>受賞</dt><dd>対話発表賞（一般）</dd></div>
             </dl>
         </header>
 
-        <aside class="paper-notice" aria-label="文書状態について">
-            <strong>WISS 2026への投稿版です</strong>
-            <p>デモ発表として採択された際の投稿版を掲載している．本発表は対話発表賞（一般）を受賞した．デモ発表は審査あり・論文査読なしの区分であり，本予稿は論文査読を経た文書ではない．今後の更新版と内容が異なる場合がある．</p>
-        </aside>
+        <nav class="paper-version-links" aria-label="発表資料の目次">
+            <a href="#proceedings">予稿集掲載版</a>
+            <a href="#poster">発表ポスター</a>
+        </nav>
 
-        <section class="paper-viewer-shell" aria-label="WISS 2026投稿予稿">
-            <div class="paper-viewer-guard" aria-hidden="true">
-                <span><i></i>ブラウザ内閲覧</span>
-                <small>WISS 2026 投稿版・3ページ</small>
+        <section id="proceedings" class="wiss-material" aria-labelledby="proceedings-title">
+            <h2 id="proceedings-title">予稿集掲載版</h2>
+            <p>捕球後の送球，内野手と走者の動き，送球アシストの設計をまとめたデモ発表予稿です（3ページ，審査あり・論文査読なし）．</p>
+            <div class="paper-viewer-shell">
+                <iframe class="paper-frame" src="materials/3-A22.pdf#view=FitH" title="WISS 2026 予稿集掲載版（全3ページ）"></iframe>
             </div>
-            <iframe
-                class="paper-frame"
-                src="materials/WISS2026-submitted-paper.pdf#toolbar=0&navpanes=0&scrollbar=1&view=FitH"
-                title="WISS 2026投稿予稿 全3ページ"
-                loading="eager"
-                referrerpolicy="no-referrer">
-            </iframe>
-            <noscript><p class="paper-fallback">PDFの表示にはJavaScriptを利用できるブラウザが必要です．</p></noscript>
+            <p><a href="materials/3-A22.pdf" target="_blank" rel="noopener">予稿のPDFを別タブで開く</a></p>
         </section>
 
-        <section class="paper-version-note">
-            <div>
-                <strong>この文書について</strong>
-                <p>進塁阻止のインタラクション，捕球後の送球設計，送球アシスト，実装状況，未来ビジョンを掲載している．</p>
+        <section id="poster" class="wiss-material" aria-labelledby="poster-title">
+            <h2 id="poster-title">発表ポスター</h2>
+            <p>当日のデモ発表資料です．捕球から持ち替え・送球までの操作，盗塁阻止の判定，捕手・走者・内野手の役割を図解しています（2ページ）．</p>
+            <div class="paper-viewer-shell">
+                <iframe class="paper-frame" src="materials/WISS2026-poster.pdf#view=FitH" title="WISS 2026 発表ポスター（全2ページ）" loading="lazy"></iframe>
             </div>
-            <div class="paper-version-links">
-                <a href="index.html#interaction">体験の流れを見る <span aria-hidden="true">→</span></a>
-                <a href="index.html#future">未来ビジョンを見る <span aria-hidden="true">→</span></a>
-            </div>
+            <p><a href="materials/WISS2026-poster.pdf" target="_blank" rel="noopener">ポスターのPDFを別タブで開く</a></p>
         </section>
     </main>
 
     <footer class="site-footer">
         <p><strong>CatcherX Research Archive</strong><br>山口 瑞悠・橋田 光代<br>福知山公立大学</p>
-        <p>WISS 2026 投稿予稿</p>
+        <p>WISS 2026 発表資料</p>
     </footer>
     <script src="../../assets/js/language-switch.js"></script>
 </body>

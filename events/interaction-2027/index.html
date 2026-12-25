@@ -3,8 +3,8 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="CatcherXの発表ごとの研究記録，データ，論文，発表資料を確認するページ">
-    <title>発表記録 | CatcherX Research Archive</title>
+    <meta name="description" content="インタラクション2027投稿研究の概要．捕手の送球指示，野手の中継，本塁での受球とタッチを一続きのVR体験として扱う．">
+    <title>インタラクション2027 | CatcherX Research Archive</title>
     <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text x=%2250%%22 y=%2250%%22 style=%22dominant-baseline:central;text-anchor:middle;font-size:90px;%22>⚾</text></svg>">
     <link rel="stylesheet" href="../../assets/css/style.css">
 </head>
@@ -33,10 +33,30 @@
         </header>
         <div class="container event-page-body">
             <section class="event-overview" aria-labelledby="event-overview-title">
-                <div><p class="section-kicker">ABOUT THIS PRESENTATION</p><h2 id="event-overview-title">この発表について</h2></div>
+                <div><p class="section-kicker">RESEARCH OVERVIEW</p><h2 id="event-overview-title">球を持たない捕手は，守備にどう関わるか</h2></div>
                 <div><p id="eventDescription"></p><p id="eventNote" class="event-note"></p></div>
             </section>
-            <div id="eventContents" class="event-contents" aria-live="polite"></div>
+            <div class="event-contents">
+                <section class="event-overview">
+                    <div><p class="section-kicker">FROM PITCH TO HOME</p><h2>一球の中で，指示する側から受ける側へ</h2></div>
+                    <div>
+                        <ol>
+                            <li><strong>投球前：</strong>球種とコースを選び，投手にサインを出します．</li>
+                            <li><strong>打球後：</strong>球と走者の動きを見ながら，野手の次の送球先と，中継を使うかどうかを指示します．</li>
+                            <li><strong>本塁への返球：</strong>ミットで受け，球を保持したまま走者にタッチします．保持やタッチが成立したか，走者がいつ本塁に着いたかが判定に関わります．</li>
+                        </ol>
+                    </div>
+                </section>
+                <section class="event-overview">
+                    <div><p class="section-kicker">WHEN A CALL TAKES EFFECT</p><h2>同じ指示でも，出す時点で変わる</h2></div>
+                    <div><p>たとえば，外野手から中継野手への送球がすでに飛んでいるときに本塁を指定すると，飛行中の球は曲がらず，中継野手が受けた後の送球に指示が反映されます．指示がなければ，野手は状況に応じて自ら送球の要否と送球先を判断します．</p></div>
+                </section>
+                <section class="event-overview">
+                    <div><p class="section-kicker">IMPLEMENTATION AND VALIDATION</p><h2>投稿で報告したこと</h2></div>
+                    <div><p>捕手の指示がどの送球に反映されるか，本塁への返球に捕手自身がどう対応するかを実装しました．スクリプトによる動作検証では，外野送球中の指示が中継後の送球に反映され，捕手の保持・タッチに応じて本塁での判定が分かれることを確認しました．</p><p class="event-note">これは実装の動作確認です．体験者が実際にどの時点まで判断できるかや，指示による成績の変化を検証した結果ではありません．</p></div>
+                </section>
+            </div>
+            <div id="eventContents" class="event-contents"></div>
         </div>
     </main>
     <footer class="site-footer">

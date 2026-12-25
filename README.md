@@ -27,7 +27,7 @@
 - 元ログを保持した品質フラグ，除外基準，予稿掲載値との差異の公開
 - NASA-TLXおよびSystem Usability Scale（SUS）の固定ID・OTP認証付き回答収集
 - EC2026口頭発表スライド・会場掲示用ポスターのブラウザ内公開
-- WISS 2026対話発表賞（一般）の受賞記録，投稿予稿，進塁阻止インタラクション，送球アシスト，未来ビジョンの公開
+- WISS 2026対話発表賞（一般）の受賞記録，予稿集掲載版・発表ポスター，進塁阻止インタラクション，送球アシスト，未来ビジョンの公開
 
 ## ページ構成
 
@@ -44,8 +44,10 @@
 | [`events/ec2026/results.html`](events/ec2026/results.html) | 捕球動作の全体結果，指標定義，球速別・プレイヤ別集計 |
 | [`events/ec-special-issue/profile.html`](events/ec-special-issue/profile.html) | EC特集号2027追加実験の事前属性登録 |
 | [`events/ec-special-issue/evaluation.html`](events/ec-special-issue/evaluation.html) | 固定ID・OTP認証付きの本試行後アンケート（TLX・操作感・自由記述・SUS） |
-| [`events/wiss-2026/`](events/wiss-2026/) | WISS 2026投稿予稿と，捕球後の送球による進塁阻止を扱う研究ページ |
-| [`events/wiss-2026/paper.html`](events/wiss-2026/paper.html) | WISS 2026投稿予稿のブラウザ内閲覧 |
+| [`events/ec2025/`](events/ec2025/) | VR捕球シミュレータの研究概要と，EC2025予稿のブラウザ内閲覧 |
+| [`events/wiss-2026/`](events/wiss-2026/) | 捕球後の送球による進塁阻止を扱う研究ページ |
+| [`events/wiss-2026/paper.html`](events/wiss-2026/paper.html) | WISS 2026の予稿集掲載版・発表ポスターのブラウザ内閲覧 |
+| [`events/interaction-2027/`](events/interaction-2027/) | 捕手の守備指示と本塁での受球・タッチの研究概要（提出原稿は非公開） |
 | [`assets/js/events-data.js`](assets/js/events-data.js) | 過去・現在・将来の発表情報と発表別リンクの共通データ |
 | [`assets/js/news-data.js`](assets/js/news-data.js) | ホームとお知らせページで共有する更新情報 |
 

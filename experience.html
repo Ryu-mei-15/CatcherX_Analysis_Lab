@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="VR捕手システムCatcherXでできること，体験者が行う操作，一球の流れ，EC2026版とWISS 2026版の違いを紹介するページ">
+    <meta name="description" content="VR捕手システムCatcherXの基本体験（EC2026）と，打球後の守備指示・本塁での受球とタッチを加えた拡張（インタラクション2027投稿研究）を紹介します．">
     <title>CatcherXでできること | CatcherX Research Archive</title>
     <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text x=%2250%%22 y=%2250%%22 style=%22dominant-baseline:central;text-anchor:middle;font-size:90px;%22>⚾</text></svg>">
     <link rel="stylesheet" href="assets/css/style.css">
@@ -25,14 +25,14 @@
     <header class="experience-hero">
         <div class="experience-hero-inner">
             <p class="experience-eyebrow">WHAT IS CATCHERX?</p>
-            <h1>VRで捕手になり，<br><span>考えて，捕って，投げる．</span></h1>
+            <h1>VRで捕手になり，<br><span>捕って，投げて，指示する．</span></h1>
             <p>
                 CatcherXは，野球の捕手が一球ごとに行う判断と身体動作を体験するVRシステムです．
                 体験者はホームベース後方の捕手位置に入り，配球を選び，ミットを構え，飛来する球を捕ります．
-                現在の拡張版では，捕球後に持ち替えて塁へ送球し，走者の進塁阻止まで体験できます．
+                拡張版では，走者を止めるために自分で送球するだけでなく，打球を追う野手に送球先を指示し，本塁への返球を受けて走者にタッチできます．
             </p>
             <div class="experience-hero-tags" aria-label="CatcherXで扱う体験">
-                <span>配球判断</span><span>投球予測</span><span>捕球</span><span>持ち替え</span><span>塁送球</span><span>進塁阻止</span>
+                <span>配球判断</span><span>投球予測</span><span>捕球</span><span>塁送球</span><span>守備指示</span><span>本塁での受球・タッチ</span>
             </div>
             <a class="archive-button primary" href="#one-pitch">一球の流れを見る</a>
         </div>
@@ -47,15 +47,15 @@
             <div class="experience-role-grid">
                 <article>
                     <span>YOU</span><h3>体験者が行うこと</h3>
-                    <ul><li>球種とコースを決める</li><li>捕球位置を予測して構える</li><li>球を見てミットを動かす</li><li>結果を見て次の配球を考える</li><li>拡張版では持ち替えて塁へ投げる</li></ul>
+                    <ul><li>球種とコースを決める</li><li>捕球位置を予測して構える</li><li>球を見てミットを動かす</li><li>結果を見て次の配球を考える</li><li>拡張版では塁への送球や野手への指示を行う</li></ul>
                 </article>
                 <article>
                     <span>SYSTEM</span><h3>システムが提示すること</h3>
-                    <ul><li>選択した配球に応じた投球</li><li>狙いと実際の到着点のズレ</li><li>捕球成否と打者の反応</li><li>走者のスタートと内野手の動き</li><li>タッチと走者到達によるアウト／セーフ</li></ul>
+                    <ul><li>選択した配球に応じた投球</li><li>狙いと実際の到着点のズレ</li><li>捕球成否と打者の反応</li><li>拡張版では打球に応じて野手と走者が動く</li><li>本塁での保持・タッチと走者到達による判定</li></ul>
                 </article>
                 <article>
                     <span>LOG</span><h3>研究用に記録すること</h3>
-                    <ul><li>選んだ球種・コース</li><li>構え・球到着・捕球の位置</li><li>ミットの移動と捕球結果</li><li>打者反応後の次球選択</li><li>拡張版では送球動作と到達結果</li></ul>
+                    <ul><li>選んだ球種・コース</li><li>構え・球到着・捕球の位置</li><li>ミットの移動と捕球結果</li><li>打者反応後の次球選択</li><li>拡張版では指示・送球・本塁での判定に関するイベント</li></ul>
                 </article>
             </div>
             <figure class="experience-figure experience-video-figure">
@@ -131,8 +131,8 @@
 
         <section class="experience-section container" aria-labelledby="versions-title">
             <div class="experience-section-heading">
-                <div><p class="section-kicker">TWO RESEARCH STAGES</p><h2 id="versions-title">研究の進展に合わせて，体験範囲を広げている</h2></div>
-                <p>EC2026では配球から捕球・次球判断までを扱い，WISS 2026では捕球後のフィールドプレイを追加しました．</p>
+                <div><p class="section-kicker">CORE AND EXTENSION</p><h2 id="versions-title">配球と捕球を土台に，チームの守備へ</h2></div>
+                <p>EC2026の基本体験を土台に，WISS 2026では持ち替え・送球と盗塁阻止を追加しました．インタラクション2027への投稿では，さらに打球後の守備を扱っています．</p>
             </div>
             <div class="experience-version-grid">
                 <article class="ec-version">
@@ -143,47 +143,46 @@
                     <a href="events/ec2026/">EC2026の研究と実験結果を見る →</a>
                 </article>
                 <article class="wiss-version">
-                    <div class="experience-version-head"><span>WISS 2026</span><small>現在の拡張</small></div>
-                    <h3>捕球後に持ち替え，送球して進塁を阻止する</h3>
-                    <p>一球の後半を，捕手・走者・内野手が関わるフィールドプレイへ広げた段階です．</p>
-                    <ul><li>右手へのボールの持ち替え</li><li>二塁・三塁などへの送球</li><li>走者のスタートと進塁</li><li>内野手の捕球とタッチ</li><li>アウト／セーフ判定</li></ul>
-                    <a href="events/wiss-2026/">WISS 2026の拡張を見る →</a>
+                    <div class="experience-version-head"><span>インタラクション2027</span><small>拡張・投稿済み</small></div>
+                    <h3>球を持たない間も，捕手として守備に関わる</h3>
+                    <p>打球後に野手と走者の動きを見て指示を出し，本塁に返球されたら受け手になります．</p>
+                    <ul><li>打球と走者の動きを見極める</li><li>野手の次の送球先を指定する</li><li>中継を使うかどうか指示する</li><li>返球をミットで受け，保持して走者にタッチする</li></ul>
+                    <a href="events/interaction-2027/">インタラクション2027の研究概要を見る</a>
                 </article>
             </div>
         </section>
 
-        <section class="experience-throw-section">
+        <section id="team-defense" class="experience-throw-section" aria-labelledby="team-defense-title">
             <div class="container">
                 <div class="experience-section-heading light">
-                    <div><p class="section-kicker">AFTER THE CATCH</p><h2>拡張版では，捕った後のプレイも自分で行う</h2></div>
-                    <p>捕球後，右手へ持ち替え，走者の進塁先を判断して送球します．自動で成功するのではなく，動作の方向や速度に応じたズレが結果へ残ります．</p>
+                    <div><p class="section-kicker">AFTER THE HIT</p><h2 id="team-defense-title">打球を見て指示し，本塁で返球を受ける</h2></div>
+                    <p>たとえば，外野へ打球が飛び，二塁走者が本塁を狙う場面．捕手は野手を直接動かすのではなく，捕手の位置から状況を見て指示し，自分のミットで返球に対応します．</p>
                 </div>
                 <div class="experience-throw-flow">
-                    <article><span>01</span><strong>走者がスタート</strong><p>投球と同時に盗塁などの進塁が始まる．</p></article>
+                    <article><span>01</span><strong>打球と走者を見る</strong><p>誰が打球を捕りそうか，走者がどこまで進んでいるかを見る．</p></article>
                     <i aria-hidden="true">→</i>
-                    <article><span>02</span><strong>捕球して持ち替える</strong><p>左手のミットから右手へボールを移す．</p></article>
+                    <article><span>02</span><strong>野手に指示を出す</strong><p>送球先の塁と，中継を使うかを指定する．</p></article>
                     <i aria-hidden="true">→</i>
-                    <article><span>03</span><strong>進塁先へ投げる</strong><p>二塁・三塁など，守るべき塁を見て送球する．</p></article>
+                    <article><span>03</span><strong>本塁への返球を捕る</strong><p>球が本塁に来たら，軌道にミットを合わせて受ける．</p></article>
                     <i aria-hidden="true">→</i>
-                    <article><span>04</span><strong>結果が決まる</strong><p>タッチ完了と走者到達の早い方で判定する．</p></article>
+                    <article><span>04</span><strong>走者にタッチする</strong><p>この場面では球を保持したまま走者に触れ，本塁到達に間に合ったかで結果が決まる．</p></article>
                 </div>
-                <div class="experience-scenarios" aria-label="体験できる送球場面">
-                    <span>二盗阻止</span><span>三盗阻止</span><span>ダブルスチール</span><span>一塁牽制</span><span>投手返球</span>
-                </div>
-                <figure class="experience-figure experience-wiss-figure">
-                    <div class="experience-wiss-crop" role="img" aria-label="投手の投球開始と同時に一塁・二塁走者が進塁を始めるCatcherXのVR画面"></div>
-                    <figcaption>
-                        <strong>投球と同時に，走者も動き始める</strong>
-                        <span>捕手は球だけでなく走者と内野手の状況も見て，捕球後にどこへ送球するかを判断します．</span>
-                    </figcaption>
-                </figure>
+                <aside class="experience-defense-note">
+                    <h3>同じ「本塁へ」でも，指示する時点で変わる</h3>
+                    <dl>
+                        <div><dt>外野手がまだ球を持っている</dt><dd>外野手の次の送球に指示が反映されます．</dd></div>
+                        <div><dt>外野手から中継野手へ送球中</dt><dd>飛んでいる球は曲がらず，中継野手が受けた後の送球に指示が反映されます．</dd></div>
+                    </dl>
+                    <p>指示を出さなくても，必要と判断した野手は自分で送球先を選んで投げます．</p>
+                    <a href="events/interaction-2027/">指示と本塁判定の研究概要を読む</a>
+                </aside>
             </div>
         </section>
 
         <section class="experience-section container" aria-labelledby="research-use-title">
             <div class="experience-section-heading">
                 <div><p class="section-kicker">WHY THIS EXPERIENCE?</p><h2 id="research-use-title">体験を通して，捕手の判断と動きを調べる</h2></div>
-                <p>CatcherXは，捕手の判断から捕球・送球までを一続きで再現すると同時に，どのように考え，どの方向へ身体を動かしたかを記録・分析できるVRシミュレータです．</p>
+                <p>CatcherXは，配球，捕球，送球や守備指示を一続きのプレイとして扱います．何を選んだか，ミットをどう動かしたか，指示がどの送球に反映されたかを記録し，捕手の判断と動作を調べます．</p>
             </div>
             <div class="experience-purpose-grid">
                 <article><span>01</span><h3>捕手視点を体験する</h3><p>打者の後ろから投球を受け，配球と捕球を同じ立場で経験する．</p></article>
